@@ -7,6 +7,12 @@ out-tsc
 
 # dependencies
 node_modules
+dist
+.nx
+.angular
+coverage
+db.sqlite
+.env
 
 # IDEs and editors
 /.idea
@@ -40,3 +46,7 @@ Thumbs.db
 
 .nx/cache
 .nx/workspace-data
+
+.angular
+
+__screenshots__/
